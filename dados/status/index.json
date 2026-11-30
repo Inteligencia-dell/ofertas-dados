@@ -1,13 +1,13 @@
 {
  "overall": "yellow",
- "updated": "2026-11-30T02:49:11+00:00",
+ "updated": "2026-11-30T22:46:02+00:00",
  "freshness": {
   "ageHours": 0,
-  "reference": "2026-11-30T02:49:11+00:00"
+  "reference": "2026-11-30T22:46:02+00:00"
  },
  "counts": {
-  "green": 1,
-  "yellow": 417,
+  "green": 4,
+  "yellow": 414,
   "red": 142
  },
  "alertCount": 142,
