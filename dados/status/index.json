@@ -1,16 +1,16 @@
 {
- "overall": "yellow",
- "updated": "2026-12-03T11:47:51+00:00",
+ "overall": "red",
+ "updated": "2026-12-04T08:47:57+00:00",
  "freshness": {
   "ageHours": 0,
-  "reference": "2026-12-03T11:47:51+00:00"
+  "reference": "2026-12-04T08:47:57+00:00"
  },
  "counts": {
-  "green": 1,
-  "yellow": 417,
-  "red": 142
+  "green": 0,
+  "yellow": 410,
+  "red": 150
  },
- "alertCount": 142,
+ "alertCount": 150,
  "alerts": [
   {
    "msg": "Alares · ALVARES MACHADO: FONTE_SITE nao validou a oferta (HTTP sem preco/velocidade extraiveis | Chromium sem preco/velocidade extraiveis)"
